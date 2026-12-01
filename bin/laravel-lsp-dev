@@ -1,0 +1,4 @@
+#!/bin/sh
+# The Laravel extension launches its server as a binary; ours runs through PHP.
+dir="$(dirname "$(readlink -f "$0")")"
+exec php "$dir/../server" "$@"
