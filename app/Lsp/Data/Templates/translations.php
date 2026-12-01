@@ -101,7 +101,7 @@ $translator = new class
             }
         }
 
-        return [lang_path()];
+        return [app()->langPath()];
     }
 
     public function collectFromPath(string $path, ?string $namespace = null)
